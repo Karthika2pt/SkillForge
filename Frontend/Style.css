@@ -1,0 +1,308 @@
+
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8ff;
+    color: #1e293b;
+}
+
+/* Website header */
+header {
+    background-color: #2563eb;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+/* Subtitle */
+p {
+    font-size: 18px;
+}
+
+
+/* Welcome section */
+.hero {
+    text-align: center;
+    padding: 10px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #1d4ed8;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+/* Get Started button */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 18px 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* Navigation buttons */
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.login-btn {
+    background-color: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.signup-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-buttons {
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+.features {
+    padding: 25px 30px 60px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 30px;
+    color: #1d4ed8;
+    margin-bottom: 35px;
+}
+
+/* Feature card layout */
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual cards */
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.feature-card h3 {
+    color: #2563eb;
+    font-size: 20px;
+}
+
+.feature-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Feature icons */
+.feature-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.courses {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f4f8ff;
+}
+
+.courses h2 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.courses p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.course-card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+.assessment {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #eff6ff;
+}
+
+.assessment h2 {
+    font-size: 30px;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.assessment p {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.assessment-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.assessment-btn:hover {
+    background-color: #1e40af;
+}
+
+.get-started-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.get-started-btn:hover {
+    background-color: #1e40af;
+}
+
