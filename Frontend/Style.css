@@ -306,3 +306,170 @@ button:hover {
     background-color: #1e40af;
 }
 
+/* Hero section buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.get-started-btn,
+.login-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.get-started-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.get-started-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.hero-buttons .login-btn {
+    background-color: white;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+/* Registration Page */
+
+.register-container {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.register-container h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.register-container p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.register-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-container label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.register-container input {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.register-container button {
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background-color: #1d4ed8;
+}
+/* Profile Page */
+
+.register-container select {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.register-container .goal-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.register-container .goal-option input {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.register-container form button {
+    margin-top: 15px;
+}
+
+/* Dashboard Page */
+
+.dashboard {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.dashboard h1 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.dashboard > p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h2 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.dashboard-card button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.dashboard-card button:hover {
+    background-color: #1d4ed8;
+}

@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learner Profile - Skill Forge</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <section class="register-container">
+
+        <h1>Tell Us About Yourself</h1>
+        <p>Help us create your personalized learning journey.</p>
+
+        <form action="dashboard.html" method="GET">
+
+            <label for="category">Learner Category</label>
+            <select id="category" name="category" required>
+                <option value="">Select your category</option>
+                <option>School Student</option>
+                <option>College Student</option>
+                <option>Working Professional</option>
+                <option>Job Seeker</option>
+                <option>Career Changer</option>
+                <option>Independent Learner</option>
+            </select>
+
+            <label for="background">Education / Professional Background</label>
+            <input type="text" id="background" name="background"
+                   placeholder="Example: B.Sc. Computer Science">
+
+            
+<label>Education & Career Goals</label>
+
+<label class="goal-option">
+    <input type="checkbox" name="goals" value="Higher Education">
+    Higher Education
+</label>
+
+<label class="goal-option">
+    <input type="checkbox" name="goals" value="Job Preparation">
+    Job Preparation
+</label>
+
+<label class="goal-option">
+    <input type="checkbox" name="goals" value="Skill Development">
+    Skill Development
+</label>
+
+<label class="goal-option">
+    <input type="checkbox" name="goals" value="Career Change">
+    Career Change
+</label>
+
+<label class="goal-option">
+    <input type="checkbox" name="goals" value="Personal Learning">
+    Personal Learning
+</label>
+
+
+            <button type="submit">Continue</button>
+
+        </form>
+
+    </section>
+    <script src="profile.js"></script>
+
+</body>
+</html>

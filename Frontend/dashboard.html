@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Skill Forge</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Skill Forge</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#progress">My Progress</a>
+            <a href="#achievements">Achievements</a>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="login-btn">Profile</button>
+        </div>
+    </nav>
+
+    <section class="dashboard">
+
+        <h1>Welcome to Skill Forge!</h1>
+
+        <p>Your personalized learning journey starts here.</p>
+<div class="dashboard-card">
+    <h2>My Learning Goals</h2>
+
+    <p id="learner-category"></p>
+
+    <p id="learner-background"></p>
+
+    <ul id="learner-goals"></ul>
+</div>
+
+        <div class="dashboard-card">
+            <h2>Competency Assessment</h2>
+            <p>Discover your current skills and identify areas to improve.</p>
+            <button>Start Assessment</button>
+        </div>
+
+        <div class="dashboard-card" id="progress">
+            <h2>My Progress</h2>
+            <p>Your learning progress will appear here.</p>
+        </div>
+
+        <div class="dashboard-card" id="achievements">
+            <h2>My Achievements</h2>
+            <p>Your points, badges and learning streaks will appear here.</p>
+        </div>
+
+    </section>
+<script src="dashboard.js"></script>
+</body>
+</html>
